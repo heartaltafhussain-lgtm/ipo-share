@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T16:37:54+05:30",
+  "updated_at": "2026-11-29T00:49:59+05:30",
   "ipos": [
     {
       "id": "sahajanand-medical-technologies-ipo-2550",
@@ -463,32 +463,6 @@
       "week1_flag": false
     },
     {
-      "id": "varmora-granito-ipo-2563",
-      "company": "Varmora Granito Ltd.",
-      "symbol": "VARMORA",
-      "segment": "Mainboard",
-      "gmp": null,
-      "applications": null,
-      "first_seen": "2026-10-10",
-      "close_date": "2026-09-24",
-      "listing_date": "2026-09-29",
-      "price_band": "₹140 to ₹148",
-      "issue_size_cr": 708.0,
-      "subscription": {
-        "qib": 3.1,
-        "nii": 0.94,
-        "retail": 1.02,
-        "total": 1.6
-      },
-      "source": "https://www.chittorgarh.com/ipo/varmora-granito-ipo/2563/",
-      "details_url": "https://www.chittorgarh.com/ipo/varmora-granito-ipo/2563/",
-      "status": "Listed",
-      "issue_price": 148.0,
-      "sale_type": "Fresh capital cum OFS",
-      "week1_move_pct": -14.3,
-      "week1_flag": false
-    },
-    {
       "id": "zetwerk-ipo-3091",
       "company": "Zetwerk Manufacturing Business Ltd.",
       "symbol": "ZETWERK",
@@ -782,7 +756,7 @@
         "employee": 8.67
       },
       "listing_date": "2026-11-26",
-      "week1_move_pct": -5.25,
+      "week1_move_pct": -5.79,
       "week1_flag": false,
       "issue_price": 272.0,
       "listing_price": 278.0
@@ -810,7 +784,7 @@
         "total": 1.52
       },
       "listing_date": "2026-11-27",
-      "week1_move_pct": -1.12,
+      "week1_move_pct": -0.92,
       "week1_flag": false,
       "issue_price": 136.0,
       "listing_price": 134.0

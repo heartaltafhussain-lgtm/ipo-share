@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T07:52:26+05:30",
+  "updated_at": "2026-11-30T18:09:26+05:30",
   "ipos": [
     {
       "id": "sahajanand-medical-technologies-ipo-2550",
@@ -650,7 +650,7 @@
         "employee": 8.67
       },
       "listing_date": "2026-11-26",
-      "week1_move_pct": -5.79,
+      "week1_move_pct": null,
       "week1_flag": false,
       "issue_price": 272.0,
       "listing_price": 278.0
@@ -678,7 +678,7 @@
         "total": 1.52
       },
       "listing_date": "2026-11-27",
-      "week1_move_pct": -0.92,
+      "week1_move_pct": null,
       "week1_flag": false,
       "issue_price": 136.0,
       "listing_price": 134.0
@@ -700,9 +700,9 @@
       "price_band": "₹181 to ₹191",
       "subscription": {
         "total": 162.34,
-        "qib": 1.0,
-        "nii": 0.74,
-        "retail": 4.09
+        "qib": 1.77,
+        "nii": 2.98,
+        "retail": 7.31
       }
     },
     {
@@ -715,11 +715,12 @@
       "first_seen": "2026-11-20",
       "open_date": "2026-11-27",
       "close_date": "2026-12-08",
-      "issue_size_cr": 600.0,
+      "issue_size_cr": 1112.6,
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
       "details_url": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
-      "status": "Open"
+      "status": "Open",
+      "price_band": "₹450 to ₹473"
     },
     {
       "id": "monomark-engineering-ipo-2972",
@@ -767,6 +768,37 @@
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
       "details_url": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
+      "status": "Open"
+    },
+    {
+      "id": "tmc-transformers-india-ipo-3177",
+      "company": "Tmc Transformers (India) Ltd.",
+      "symbol": "",
+      "segment": "Mainboard",
+      "gmp": null,
+      "applications": null,
+      "first_seen": "2026-11-30",
+      "close_date": "2026-12-08",
+      "issue_size_cr": 550.0,
+      "sale_type": "Fresh capital only",
+      "source": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/",
+      "details_url": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/",
+      "status": "Open"
+    },
+    {
+      "id": "encube-ethicals-ipo-3211",
+      "company": "Encube Ethicals Ltd.",
+      "symbol": "",
+      "segment": "Mainboard",
+      "gmp": null,
+      "applications": null,
+      "first_seen": "2026-11-30",
+      "close_date": "2026-12-07",
+      "price_band": "₹625 to ₹657",
+      "issue_size_cr": 2830.79,
+      "sale_type": "OFS only",
+      "source": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
+      "details_url": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
       "status": "Open"
     }
   ]

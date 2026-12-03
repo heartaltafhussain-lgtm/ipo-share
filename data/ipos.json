@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T06:14:15+05:30",
+  "updated_at": "2026-12-03T06:50:15+05:30",
   "ipos": [
     {
       "id": "sahajanand-medical-technologies-ipo-2550",
@@ -632,7 +632,7 @@
     {
       "id": "foodlink-fb-ipo-2493",
       "company": "Foodlink F&B Holdings (India) Ltd.",
-      "symbol": "",
+      "symbol": "FOODLINK",
       "segment": "Mainboard",
       "gmp": null,
       "applications": null,
@@ -642,14 +642,17 @@
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/foodlink-fb-ipo/2493/",
       "details_url": "https://www.chittorgarh.com/ipo/foodlink-fb-ipo/2493/",
-      "status": "Closed",
+      "status": "Listed",
       "price_band": "₹181 to ₹191",
       "subscription": {
         "total": 162.34,
         "qib": 1.77,
         "nii": 2.98,
         "retail": 7.31
-      }
+      },
+      "listing_date": "2026-12-03",
+      "week1_move_pct": null,
+      "week1_flag": false
     },
     {
       "id": "integris-medtech-ipo-2774",
@@ -684,7 +687,10 @@
       "price_band": "₹60 to ₹65",
       "issue_size_cr": 175.5,
       "subscription": {
-        "total": 52.59
+        "total": 52.59,
+        "qib": 0.77,
+        "nii": 13.08,
+        "retail": 10.18
       }
     },
     {
@@ -704,9 +710,9 @@
       "status": "Open",
       "subscription": {
         "total": 37.55,
-        "qib": 10.52,
-        "nii": 11.42,
-        "retail": 8.47
+        "qib": 10.61,
+        "nii": 60.46,
+        "retail": 30.78
       }
     },
     {
@@ -725,7 +731,11 @@
       "details_url": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
       "status": "Open",
       "subscription": {
-        "total": 239.62
+        "total": 239.62,
+        "qib": 0.44,
+        "nii": 0.03,
+        "retail": 0.1,
+        "employee": 0.46
       }
     },
     {
@@ -758,7 +768,10 @@
       "sale_type": "OFS only",
       "source": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
       "details_url": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
-      "status": "Open"
+      "status": "Open",
+      "subscription": {
+        "total": 846.6
+      }
     },
     {
       "id": "travelstack-tech-ipo-2811",
@@ -788,6 +801,22 @@
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
       "details_url": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
+      "status": "Open",
+      "price_band": "₹142 to ₹152",
+      "issue_size_cr": 281.2
+    },
+    {
+      "id": "mehta-hitech-ipo-2833",
+      "company": "Mehta Hitech Industries Ltd.",
+      "symbol": "",
+      "segment": "Mainboard",
+      "gmp": null,
+      "applications": null,
+      "first_seen": "2026-12-03",
+      "close_date": "2026-12-10",
+      "sale_type": "Fresh capital only",
+      "source": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
+      "details_url": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
       "status": "Open"
     }
   ]

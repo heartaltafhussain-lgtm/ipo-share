@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:41:01+05:30",
+  "updated_at": "2026-12-05T03:48:24+05:30",
   "ipos": [
     {
       "id": "sahajanand-medical-technologies-ipo-2550",
@@ -192,114 +192,6 @@
       "listing_price": 148.0,
       "sale_type": "Fresh capital only",
       "week1_move_pct": -14.63,
-      "week1_flag": false
-    },
-    {
-      "id": "runwal-enterprises-ipo-2298",
-      "company": "Runwal Enterprises Ltd.",
-      "symbol": "RUNWALENTR",
-      "segment": "Mainboard",
-      "gmp": null,
-      "applications": null,
-      "first_seen": "2026-10-10",
-      "close_date": "2026-09-29",
-      "listing_date": "2026-10-05",
-      "price_band": "₹290 to ₹305",
-      "issue_size_cr": 500.0,
-      "subscription": {
-        "qib": 4.1,
-        "nii": 4.14,
-        "retail": 1.19,
-        "employee": 1.2,
-        "total": 2.64
-      },
-      "source": "https://www.chittorgarh.com/ipo/runwal-enterprises-ipo/2298/",
-      "details_url": "https://www.chittorgarh.com/ipo/runwal-enterprises-ipo/2298/",
-      "status": "Listed",
-      "issue_price": 305.0,
-      "listing_price": 305.0,
-      "sale_type": "Fresh capital only",
-      "week1_move_pct": -13.92,
-      "week1_flag": false
-    },
-    {
-      "id": "german-green-steel-and-power-ipo-2497",
-      "company": "German Green Steel & Power Ltd.",
-      "symbol": "GERMAN",
-      "segment": "Mainboard",
-      "gmp": null,
-      "applications": null,
-      "first_seen": "2026-10-10",
-      "close_date": "2026-09-29",
-      "listing_date": "2026-10-05",
-      "price_band": "₹132 to ₹139",
-      "issue_size_cr": 304.0,
-      "subscription": {
-        "qib": 21.91,
-        "nii": 56.77,
-        "retail": 23.98,
-        "total": 30.42
-      },
-      "source": "https://www.chittorgarh.com/ipo/german-green-steel-and-power-ipo/2497/",
-      "details_url": "https://www.chittorgarh.com/ipo/german-green-steel-and-power-ipo/2497/",
-      "status": "Listed",
-      "issue_price": 139.0,
-      "listing_price": 142.0,
-      "sale_type": "Fresh capital cum OFS",
-      "week1_move_pct": -20.8,
-      "week1_flag": true
-    },
-    {
-      "id": "orient-cables-ipo-2532",
-      "company": "Orient Cables (India) Ltd.",
-      "symbol": "ORIENTCABL",
-      "segment": "Mainboard",
-      "gmp": null,
-      "applications": null,
-      "first_seen": "2026-10-10",
-      "close_date": "2026-09-29",
-      "listing_date": "2026-10-05",
-      "price_band": "₹258 to ₹272",
-      "issue_size_cr": 552.0,
-      "subscription": {
-        "qib": 192.68,
-        "nii": 121.9,
-        "retail": 32.21,
-        "total": 97.28
-      },
-      "source": "https://www.chittorgarh.com/ipo/orient-cables-ipo/2532/",
-      "details_url": "https://www.chittorgarh.com/ipo/orient-cables-ipo/2532/",
-      "status": "Listed",
-      "issue_price": 272.0,
-      "listing_price": 450.0,
-      "sale_type": "Fresh capital cum OFS",
-      "week1_move_pct": -15.38,
-      "week1_flag": false
-    },
-    {
-      "id": "snapdeal-ipo-2543",
-      "company": "Acevector Ltd. (Snapdeal IPO)",
-      "symbol": "ACEVECTOR",
-      "segment": "Mainboard",
-      "gmp": null,
-      "applications": null,
-      "first_seen": "2026-10-10",
-      "close_date": "2026-09-29",
-      "listing_date": "2026-10-05",
-      "price_band": "₹30 to ₹32",
-      "issue_size_cr": 420.0,
-      "subscription": {
-        "qib": 3.42,
-        "nii": 8.53,
-        "retail": 4.83,
-        "total": 5.07
-      },
-      "source": "https://www.chittorgarh.com/ipo/snapdeal-ipo/2543/",
-      "details_url": "https://www.chittorgarh.com/ipo/snapdeal-ipo/2543/",
-      "status": "Listed",
-      "issue_price": 32.0,
-      "sale_type": "Fresh capital cum OFS",
-      "week1_move_pct": 9.85,
       "week1_flag": false
     },
     {
@@ -691,7 +583,7 @@
       "sale_type": "Fresh capital only",
       "source": "https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/",
       "details_url": "https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/",
-      "status": "Open",
+      "status": "Closed",
       "price_band": "₹60 to ₹65",
       "issue_size_cr": 175.5,
       "subscription": {
@@ -737,7 +629,7 @@
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
       "details_url": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
-      "status": "Open",
+      "status": "Closed",
       "subscription": {
         "total": 239.62,
         "qib": 1.69,
@@ -828,7 +720,10 @@
       "details_url": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
       "status": "Open",
       "price_band": "₹142 to ₹152",
-      "issue_size_cr": 281.2
+      "issue_size_cr": 281.2,
+      "subscription": {
+        "total": 84.36
+      }
     },
     {
       "id": "mehta-hitech-ipo-2833",

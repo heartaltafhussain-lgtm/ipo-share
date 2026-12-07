@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T03:42:05+05:30",
+  "updated_at": "2026-12-07T10:39:44+05:30",
   "ipos": [
     {
       "id": "sahajanand-medical-technologies-ipo-2550",
@@ -490,7 +490,7 @@
         "retail": 7.31
       },
       "listing_date": "2026-12-03",
-      "week1_move_pct": -0.17,
+      "week1_move_pct": 0.55,
       "week1_flag": false,
       "issue_price": 191.0,
       "listing_price": 192.0
@@ -514,8 +514,8 @@
       "subscription": {
         "total": 500.67,
         "qib": 0.0,
-        "nii": 0.07,
-        "retail": 0.32
+        "nii": 0.14,
+        "retail": 0.47
       }
     },
     {
@@ -603,9 +603,9 @@
       "subscription": {
         "total": 246.6,
         "qib": 0.0,
-        "nii": 0.11,
-        "retail": 0.62,
-        "employee": 0.97
+        "nii": 0.25,
+        "retail": 0.97,
+        "employee": 1.22
       }
     },
     {
@@ -625,10 +625,10 @@
       "status": "Open",
       "subscription": {
         "total": 846.6,
-        "qib": 1.48,
-        "nii": 5.68,
-        "retail": 1.42,
-        "employee": 1.49
+        "qib": 1.49,
+        "nii": 16.35,
+        "retail": 2.36,
+        "employee": 2.41
       }
     },
     {
@@ -650,7 +650,7 @@
         "total": 298.19,
         "qib": 0.24,
         "nii": 0.01,
-        "retail": 0.09
+        "retail": 0.14
       }
     },
     {
@@ -669,7 +669,10 @@
       "price_band": "₹142 to ₹152",
       "issue_size_cr": 281.2,
       "subscription": {
-        "total": 84.36
+        "total": 84.36,
+        "qib": 0.0,
+        "nii": 0.07,
+        "retail": 0.09
       }
     },
     {
@@ -745,11 +748,12 @@
       "applications": null,
       "first_seen": "2026-12-06",
       "close_date": "2026-12-14",
-      "issue_size_cr": 750.0,
+      "issue_size_cr": 1418.81,
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/social-worth-technologies-ipo/3164/",
       "details_url": "https://www.chittorgarh.com/ipo/social-worth-technologies-ipo/3164/",
-      "status": "Open"
+      "status": "Open",
+      "price_band": "₹170 to ₹179"
     },
     {
       "id": "lalbaba-engineering-ipo-2660",
@@ -764,6 +768,37 @@
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/lalbaba-engineering-ipo/2660/",
       "details_url": "https://www.chittorgarh.com/ipo/lalbaba-engineering-ipo/2660/",
+      "status": "Open"
+    },
+    {
+      "id": "oyo-ipo-2843",
+      "company": "Oravel Stays Ltd. (Oravel Stays (OYO) IPO)",
+      "symbol": "",
+      "segment": "Mainboard",
+      "gmp": null,
+      "applications": null,
+      "first_seen": "2026-12-07",
+      "close_date": "2026-12-15",
+      "price_band": "₹12 to ₹13",
+      "issue_size_cr": 3350.0,
+      "sale_type": "Fresh capital only",
+      "source": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
+      "details_url": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
+      "status": "Open"
+    },
+    {
+      "id": "atomberg-technologies-ipo-3227",
+      "company": "Atomberg Technologies Ltd.",
+      "symbol": "",
+      "segment": "Mainboard",
+      "gmp": null,
+      "applications": null,
+      "first_seen": "2026-12-07",
+      "close_date": "2026-12-15",
+      "issue_size_cr": 425.0,
+      "sale_type": "Fresh capital cum OFS",
+      "source": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
+      "details_url": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
       "status": "Open"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:26:13+05:30",
+  "updated_at": "2026-12-08T22:58:43+05:30",
   "ipos": [
     {
       "id": "sahajanand-medical-technologies-ipo-2550",
@@ -433,7 +433,7 @@
         "retail": 7.31
       },
       "listing_date": "2026-12-03",
-      "week1_move_pct": -1.3,
+      "week1_move_pct": -1.42,
       "week1_flag": false,
       "issue_price": 191.0,
       "listing_price": 192.0
@@ -456,15 +456,15 @@
       "price_band": "₹450 to ₹473",
       "subscription": {
         "total": 500.67,
-        "qib": 0.01,
-        "nii": 0.42,
-        "retail": 1.01
+        "qib": 1.52,
+        "nii": 2.85,
+        "retail": 2.0
       }
     },
     {
       "id": "monomark-engineering-ipo-2972",
       "company": "Monomark Engineering (India) Ltd.",
-      "symbol": "",
+      "symbol": "MONOMARK",
       "segment": "Mainboard",
       "gmp": null,
       "applications": null,
@@ -481,7 +481,8 @@
         "qib": 133.27,
         "nii": 270.71,
         "retail": 87.35
-      }
+      },
+      "listing_date": "2026-12-09"
     },
     {
       "id": "matangi-rubber-ipo-3136",
@@ -512,7 +513,7 @@
     {
       "id": "swara-baby-products-ipo-3186",
       "company": "Swara Baby Products Ltd.",
-      "symbol": "",
+      "symbol": "SWARA",
       "segment": "Mainboard",
       "gmp": null,
       "applications": null,
@@ -530,7 +531,8 @@
         "nii": 0.33,
         "retail": 0.3,
         "employee": 1.88
-      }
+      },
+      "listing_date": "2026-12-09"
     },
     {
       "id": "tmc-transformers-india-ipo-3177",
@@ -549,10 +551,10 @@
       "price_band": "₹611 to ₹642",
       "subscription": {
         "total": 246.6,
-        "qib": 0.0,
-        "nii": 1.17,
-        "retail": 2.67,
-        "employee": 1.99
+        "qib": 1.98,
+        "nii": 5.33,
+        "retail": 5.35,
+        "employee": 2.5
       }
     },
     {
@@ -595,9 +597,9 @@
       "status": "Open",
       "subscription": {
         "total": 298.19,
-        "qib": 0.39,
-        "nii": 0.02,
-        "retail": 0.32
+        "qib": 1.42,
+        "nii": 0.12,
+        "retail": 0.81
       }
     },
     {
@@ -617,9 +619,9 @@
       "issue_size_cr": 281.2,
       "subscription": {
         "total": 84.36,
-        "qib": 0.72,
-        "nii": 1.82,
-        "retail": 0.71
+        "qib": 0.74,
+        "nii": 2.41,
+        "retail": 1.04
       }
     },
     {
@@ -639,10 +641,10 @@
       "issue_size_cr": 153.5,
       "subscription": {
         "total": 45.19,
-        "qib": 0.0,
-        "nii": 0.32,
-        "retail": 0.38,
-        "employee": 0.28
+        "qib": 1.52,
+        "nii": 1.53,
+        "retail": 1.09,
+        "employee": 1.21
       }
     },
     {
@@ -659,7 +661,10 @@
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
       "details_url": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
-      "status": "Open"
+      "status": "Open",
+      "subscription": {
+        "total": 355.07
+      }
     },
     {
       "id": "incred-holdings-ipo-2797",
@@ -675,7 +680,10 @@
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
       "details_url": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
-      "status": "Open"
+      "status": "Open",
+      "subscription": {
+        "total": 445.21
+      }
     },
     {
       "id": "milestone-gears-ipo-2799",
@@ -694,9 +702,9 @@
       "status": "Open",
       "subscription": {
         "total": 292.5,
-        "qib": 0.0,
+        "qib": 0.54,
         "nii": 0.0,
-        "retail": 0.02
+        "retail": 0.04
       }
     },
     {

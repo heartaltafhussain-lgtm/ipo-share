@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T22:58:43+05:30",
+  "updated_at": "2026-12-09T08:35:51+05:30",
   "ipos": [
     {
       "id": "sahajanand-medical-technologies-ipo-2550",
@@ -433,7 +433,7 @@
         "retail": 7.31
       },
       "listing_date": "2026-12-03",
-      "week1_move_pct": -1.42,
+      "week1_move_pct": -0.46,
       "week1_flag": false,
       "issue_price": 191.0,
       "listing_price": 192.0
@@ -452,7 +452,7 @@
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
       "details_url": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
-      "status": "Open",
+      "status": "Closed",
       "price_band": "₹450 to ₹473",
       "subscription": {
         "total": 500.67,
@@ -473,7 +473,7 @@
       "sale_type": "Fresh capital only",
       "source": "https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/",
       "details_url": "https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/",
-      "status": "Closed",
+      "status": "Listed",
       "price_band": "₹60 to ₹65",
       "issue_size_cr": 175.5,
       "subscription": {
@@ -482,7 +482,9 @@
         "nii": 270.71,
         "retail": 87.35
       },
-      "listing_date": "2026-12-09"
+      "listing_date": "2026-12-09",
+      "week1_move_pct": null,
+      "week1_flag": false
     },
     {
       "id": "matangi-rubber-ipo-3136",
@@ -524,7 +526,7 @@
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
       "details_url": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
-      "status": "Closed",
+      "status": "Listed",
       "subscription": {
         "total": 239.62,
         "qib": 1.69,
@@ -532,7 +534,9 @@
         "retail": 0.3,
         "employee": 1.88
       },
-      "listing_date": "2026-12-09"
+      "listing_date": "2026-12-09",
+      "week1_move_pct": null,
+      "week1_flag": false
     },
     {
       "id": "tmc-transformers-india-ipo-3177",
@@ -547,7 +551,7 @@
       "sale_type": "Fresh capital only",
       "source": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/",
       "details_url": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/",
-      "status": "Open",
+      "status": "Closed",
       "price_band": "₹611 to ₹642",
       "subscription": {
         "total": 246.6,
@@ -594,7 +598,7 @@
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/",
       "details_url": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/",
-      "status": "Open",
+      "status": "Closed",
       "subscription": {
         "total": 298.19,
         "qib": 1.42,

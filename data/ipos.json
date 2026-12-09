@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T08:35:51+05:30",
+  "updated_at": "2026-12-10T01:12:27+05:30",
   "ipos": [
     {
       "id": "sahajanand-medical-technologies-ipo-2550",
@@ -433,7 +433,7 @@
         "retail": 7.31
       },
       "listing_date": "2026-12-03",
-      "week1_move_pct": -0.46,
+      "week1_move_pct": -1.42,
       "week1_flag": false,
       "issue_price": 191.0,
       "listing_price": 192.0
@@ -483,8 +483,9 @@
         "retail": 87.35
       },
       "listing_date": "2026-12-09",
-      "week1_move_pct": null,
-      "week1_flag": false
+      "week1_move_pct": 5.0,
+      "week1_flag": false,
+      "issue_price": 65.0
     },
     {
       "id": "matangi-rubber-ipo-3136",
@@ -509,8 +510,9 @@
       },
       "listing_date": "2026-12-08",
       "issue_price": 172.0,
-      "week1_move_pct": 5.0,
-      "week1_flag": false
+      "week1_move_pct": 10.25,
+      "week1_flag": false,
+      "listing_price": 172.0
     },
     {
       "id": "swara-baby-products-ipo-3186",
@@ -522,7 +524,7 @@
       "first_seen": "2026-11-27",
       "close_date": "2026-12-04",
       "price_band": "₹105 to ₹111",
-      "issue_size_cr": 631.69,
+      "issue_size_cr": 631.71,
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
       "details_url": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
@@ -535,8 +537,10 @@
         "employee": 1.88
       },
       "listing_date": "2026-12-09",
-      "week1_move_pct": null,
-      "week1_flag": false
+      "week1_move_pct": -4.31,
+      "week1_flag": false,
+      "issue_price": 111.0,
+      "listing_price": 112.1
     },
     {
       "id": "tmc-transformers-india-ipo-3177",
@@ -618,14 +622,14 @@
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
       "details_url": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
-      "status": "Open",
+      "status": "Closed",
       "price_band": "₹142 to ₹152",
       "issue_size_cr": 281.2,
       "subscription": {
         "total": 84.36,
-        "qib": 0.74,
-        "nii": 2.41,
-        "retail": 1.04
+        "qib": 1.45,
+        "nii": 5.9,
+        "retail": 2.61
       }
     },
     {
@@ -642,13 +646,13 @@
       "details_url": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
       "status": "Open",
       "price_band": "₹225 to ₹240",
-      "issue_size_cr": 153.5,
+      "issue_size_cr": 153.24,
       "subscription": {
         "total": 45.19,
-        "qib": 1.52,
-        "nii": 1.53,
-        "retail": 1.09,
-        "employee": 1.21
+        "qib": 1.58,
+        "nii": 13.67,
+        "retail": 5.04,
+        "employee": 2.29
       }
     },
     {
@@ -667,7 +671,10 @@
       "details_url": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
       "status": "Open",
       "subscription": {
-        "total": 355.07
+        "total": 355.07,
+        "qib": 0.13,
+        "nii": 0.01,
+        "retail": 0.03
       }
     },
     {
@@ -686,7 +693,11 @@
       "details_url": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
       "status": "Open",
       "subscription": {
-        "total": 445.21
+        "total": 445.21,
+        "qib": 1.71,
+        "nii": 0.05,
+        "retail": 0.05,
+        "employee": 0.14
       }
     },
     {
@@ -707,8 +718,8 @@
       "subscription": {
         "total": 292.5,
         "qib": 0.54,
-        "nii": 0.0,
-        "retail": 0.04
+        "nii": 0.03,
+        "retail": 0.1
       }
     },
     {
@@ -741,7 +752,10 @@
       "source": "https://www.chittorgarh.com/ipo/lalbaba-engineering-ipo/2660/",
       "details_url": "https://www.chittorgarh.com/ipo/lalbaba-engineering-ipo/2660/",
       "status": "Open",
-      "price_band": "₹400 to ₹422"
+      "price_band": "₹400 to ₹422",
+      "subscription": {
+        "total": 290.1
+      }
     },
     {
       "id": "oyo-ipo-2843",

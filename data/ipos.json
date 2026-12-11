@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:31:09+05:30",
+  "updated_at": "2026-12-12T04:11:39+05:30",
   "ipos": [
     {
       "id": "sahajanand-medical-technologies-ipo-2550",
@@ -25,8 +25,8 @@
       "sale_type": "OFS only",
       "issue_price": 344.0,
       "listing_date": "2026-10-23",
-      "week1_move_pct": 32.75,
-      "week1_flag": true,
+      "week1_move_pct": null,
+      "week1_flag": false,
       "listing_price": 371.15
     },
     {
@@ -52,7 +52,7 @@
       "sale_type": "Fresh capital cum OFS",
       "issue_price": 289.0,
       "listing_date": "2026-10-22",
-      "week1_move_pct": -10.67,
+      "week1_move_pct": null,
       "week1_flag": false,
       "listing_price": 305.0
     },
@@ -108,7 +108,7 @@
       "sale_type": "Fresh capital cum OFS",
       "issue_price": 151.0,
       "listing_date": "2026-10-23",
-      "week1_move_pct": -13.19,
+      "week1_move_pct": null,
       "week1_flag": false
     },
     {
@@ -135,8 +135,8 @@
       "issue_price": 700.0,
       "sale_type": "OFS only",
       "listing_date": "2026-10-23",
-      "week1_move_pct": -23.85,
-      "week1_flag": true,
+      "week1_move_pct": null,
+      "week1_flag": false,
       "listing_price": 1489.0
     },
     {
@@ -163,7 +163,7 @@
       "sale_type": "OFS only",
       "issue_price": 586.0,
       "listing_date": "2026-10-23",
-      "week1_move_pct": 8.99,
+      "week1_move_pct": null,
       "week1_flag": false
     },
     {
@@ -271,7 +271,7 @@
       },
       "issue_price": 330.0,
       "listing_date": "2026-11-03",
-      "week1_move_pct": 19.99,
+      "week1_move_pct": null,
       "week1_flag": false,
       "listing_price": 355.1
     },
@@ -325,7 +325,7 @@
       },
       "issue_price": 82.0,
       "listing_date": "2026-11-05",
-      "week1_move_pct": -10.66,
+      "week1_move_pct": null,
       "week1_flag": false,
       "listing_price": 91.0
     },
@@ -463,7 +463,7 @@
       "listing_date": "2026-12-11",
       "listing_price": 480.0,
       "issue_price": 473.0,
-      "week1_move_pct": 6.31,
+      "week1_move_pct": 4.91,
       "week1_flag": false
     },
     {
@@ -488,7 +488,7 @@
         "retail": 87.35
       },
       "listing_date": "2026-12-09",
-      "week1_move_pct": 6.73,
+      "week1_move_pct": 10.5,
       "week1_flag": false,
       "issue_price": 65.0
     },
@@ -542,7 +542,7 @@
         "employee": 1.88
       },
       "listing_date": "2026-12-09",
-      "week1_move_pct": -11.13,
+      "week1_move_pct": -15.41,
       "week1_flag": false,
       "issue_price": 111.0,
       "listing_price": 112.1
@@ -600,7 +600,7 @@
       "listing_date": "2026-12-10",
       "issue_price": 657.0,
       "listing_price": 945.0,
-      "week1_move_pct": 3.35,
+      "week1_move_pct": 3.67,
       "week1_flag": false
     },
     {
@@ -627,13 +627,13 @@
       "listing_date": "2026-12-11",
       "listing_price": 173.9,
       "issue_price": 175.0,
-      "week1_move_pct": -15.16,
+      "week1_move_pct": -2.77,
       "week1_flag": false
     },
     {
       "id": "gujarat-victory-forging-ipo-2975",
-      "company": "Gujarat Victory Forging Ltd.",
-      "symbol": "",
+      "company": "Gujarat Victory Forging IPO",
+      "symbol": "GUJVICTORY",
       "segment": "Mainboard",
       "gmp": null,
       "applications": null,
@@ -650,11 +650,12 @@
         "qib": 1.45,
         "nii": 5.9,
         "retail": 2.61
-      }
+      },
+      "listing_date": "2026-12-14"
     },
     {
       "id": "mehta-hitech-ipo-2833",
-      "company": "Mehta Hitech Industries Ltd.",
+      "company": "Mehta Hitech Industries IPO",
       "symbol": "",
       "segment": "Mainboard",
       "gmp": null,
@@ -677,7 +678,7 @@
     },
     {
       "id": "veritas-finance-ipo-2006",
-      "company": "Veritas Finance Ltd.",
+      "company": "Veritas Finance IPO",
       "symbol": "",
       "segment": "Mainboard",
       "gmp": null,
@@ -689,17 +690,17 @@
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
       "details_url": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
-      "status": "Open",
+      "status": "Closed",
       "subscription": {
         "total": 355.07,
-        "qib": 1.0,
-        "nii": 0.05,
-        "retail": 0.07
+        "qib": 3.13,
+        "nii": 0.55,
+        "retail": 0.17
       }
     },
     {
       "id": "incred-holdings-ipo-2797",
-      "company": "InCred Holdings Ltd.",
+      "company": "InCred Holdings IPO",
       "symbol": "",
       "segment": "Mainboard",
       "gmp": null,
@@ -711,18 +712,18 @@
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
       "details_url": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
-      "status": "Open",
+      "status": "Closed",
       "subscription": {
         "total": 445.21,
-        "qib": 2.19,
-        "nii": 0.2,
-        "retail": 0.16,
-        "employee": 0.36
+        "qib": 13.05,
+        "nii": 1.82,
+        "retail": 0.91,
+        "employee": 1.04
       }
     },
     {
       "id": "milestone-gears-ipo-2799",
-      "company": "Milestone Gears Ltd.",
+      "company": "Milestone Gears IPO",
       "symbol": "",
       "segment": "Mainboard",
       "gmp": null,
@@ -744,7 +745,7 @@
     },
     {
       "id": "social-worth-technologies-ipo-3164",
-      "company": "Social Worth Technologies Ltd.",
+      "company": "Social Worth Technologies IPO",
       "symbol": "",
       "segment": "Mainboard",
       "gmp": null,
@@ -759,15 +760,15 @@
       "price_band": "₹170 to ₹179",
       "subscription": {
         "total": 424.32,
-        "qib": 1.05,
-        "nii": 0.02,
-        "retail": 0.05,
-        "employee": 0.92
+        "qib": 1.2,
+        "nii": 0.05,
+        "retail": 0.07,
+        "employee": 1.14
       }
     },
     {
       "id": "lalbaba-engineering-ipo-2660",
-      "company": "Lalbaba Engineering Ltd.",
+      "company": "Lalbaba Engineering IPO",
       "symbol": "",
       "segment": "Mainboard",
       "gmp": null,
@@ -783,13 +784,13 @@
       "subscription": {
         "total": 290.1,
         "qib": 0.07,
-        "nii": 0.84,
-        "retail": 0.67
+        "nii": 2.83,
+        "retail": 1.97
       }
     },
     {
       "id": "oyo-ipo-2843",
-      "company": "Oravel Stays Ltd. (Oravel Stays (OYO) IPO)",
+      "company": "Oravel Stays (OYO) IPO",
       "symbol": "",
       "segment": "Mainboard",
       "gmp": null,
@@ -803,16 +804,16 @@
       "details_url": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
       "status": "Open",
       "subscription": {
-        "qib": 0.04,
-        "nii": 0.01,
-        "retail": 0.1,
-        "employee": 0.51,
-        "total": 0.04
+        "qib": 0.55,
+        "nii": 0.15,
+        "retail": 0.52,
+        "employee": 3.34,
+        "total": 0.44
       }
     },
     {
       "id": "atomberg-technologies-ipo-3227",
-      "company": "Atomberg Technologies Ltd.",
+      "company": "Atomberg Technologies IPO",
       "symbol": "",
       "segment": "Mainboard",
       "gmp": null,
@@ -826,16 +827,16 @@
       "status": "Open",
       "price_band": "₹120 to ₹127",
       "subscription": {
-        "qib": 0.0,
-        "nii": 0.17,
-        "retail": 0.52,
-        "employee": 0.1,
-        "total": 0.08
+        "total": 596.41,
+        "qib": 0.97,
+        "nii": 2.74,
+        "retail": 4.94,
+        "employee": 1.05
       }
     },
     {
       "id": "appl-containers-ipo-2643",
-      "company": "Appl Containers Ltd.",
+      "company": "Appl Containers IPO",
       "symbol": "",
       "segment": "Mainboard",
       "gmp": null,
@@ -851,7 +852,7 @@
     },
     {
       "id": "sillverton-industries-ipo-2499",
-      "company": "Sillverton Industries Ltd.",
+      "company": "Sillverton Industries IPO",
       "symbol": "",
       "segment": "Mainboard",
       "gmp": null,
@@ -863,6 +864,38 @@
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
       "details_url": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
+      "status": "Open"
+    },
+    {
+      "id": "anjali-labtech-ipo-2786",
+      "company": "Anjali Labtech IPO",
+      "symbol": "",
+      "segment": "Mainboard",
+      "gmp": null,
+      "applications": null,
+      "first_seen": "2026-12-12",
+      "close_date": "2026-12-22",
+      "price_band": "Not announced yet",
+      "issue_size_cr": 1225.0,
+      "sale_type": "Fresh capital cum OFS",
+      "source": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
+      "details_url": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
+      "status": "Open"
+    },
+    {
+      "id": "svatantra-microfin-ipo-3220",
+      "company": "Svatantra Microfin IPO",
+      "symbol": "",
+      "segment": "Mainboard",
+      "gmp": null,
+      "applications": null,
+      "first_seen": "2026-12-12",
+      "close_date": "2026-12-18",
+      "price_band": "₹104 to ₹110",
+      "issue_size_cr": 2116.21,
+      "sale_type": "Fresh capital cum OFS",
+      "source": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
+      "details_url": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
       "status": "Open"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T14:39:33+05:30",
+  "updated_at": "2026-12-11T10:31:09+05:30",
   "ipos": [
     {
       "id": "sahajanand-medical-technologies-ipo-2550",
@@ -25,8 +25,8 @@
       "sale_type": "OFS only",
       "issue_price": 344.0,
       "listing_date": "2026-10-23",
-      "week1_move_pct": null,
-      "week1_flag": false,
+      "week1_move_pct": 32.75,
+      "week1_flag": true,
       "listing_price": 371.15
     },
     {
@@ -52,7 +52,7 @@
       "sale_type": "Fresh capital cum OFS",
       "issue_price": 289.0,
       "listing_date": "2026-10-22",
-      "week1_move_pct": null,
+      "week1_move_pct": -10.67,
       "week1_flag": false,
       "listing_price": 305.0
     },
@@ -108,7 +108,7 @@
       "sale_type": "Fresh capital cum OFS",
       "issue_price": 151.0,
       "listing_date": "2026-10-23",
-      "week1_move_pct": null,
+      "week1_move_pct": -13.19,
       "week1_flag": false
     },
     {
@@ -135,8 +135,8 @@
       "issue_price": 700.0,
       "sale_type": "OFS only",
       "listing_date": "2026-10-23",
-      "week1_move_pct": null,
-      "week1_flag": false,
+      "week1_move_pct": -23.85,
+      "week1_flag": true,
       "listing_price": 1489.0
     },
     {
@@ -163,7 +163,7 @@
       "sale_type": "OFS only",
       "issue_price": 586.0,
       "listing_date": "2026-10-23",
-      "week1_move_pct": null,
+      "week1_move_pct": 8.99,
       "week1_flag": false
     },
     {
@@ -271,7 +271,7 @@
       },
       "issue_price": 330.0,
       "listing_date": "2026-11-03",
-      "week1_move_pct": null,
+      "week1_move_pct": 19.99,
       "week1_flag": false,
       "listing_price": 355.1
     },
@@ -325,7 +325,7 @@
       },
       "issue_price": 82.0,
       "listing_date": "2026-11-05",
-      "week1_move_pct": null,
+      "week1_move_pct": -10.66,
       "week1_flag": false,
       "listing_price": 91.0
     },
@@ -441,7 +441,7 @@
     {
       "id": "integris-medtech-ipo-2774",
       "company": "Integris Medtech Ltd.",
-      "symbol": "",
+      "symbol": "INTEGRIS",
       "segment": "Mainboard",
       "gmp": null,
       "applications": null,
@@ -452,14 +452,19 @@
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
       "details_url": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
-      "status": "Closed",
+      "status": "Listed",
       "price_band": "₹450 to ₹473",
       "subscription": {
         "total": 500.67,
         "qib": 1.52,
         "nii": 2.85,
         "retail": 2.0
-      }
+      },
+      "listing_date": "2026-12-11",
+      "listing_price": 480.0,
+      "issue_price": 473.0,
+      "week1_move_pct": 6.31,
+      "week1_flag": false
     },
     {
       "id": "monomark-engineering-ipo-2972",
@@ -483,7 +488,7 @@
         "retail": 87.35
       },
       "listing_date": "2026-12-09",
-      "week1_move_pct": -2.41,
+      "week1_move_pct": 6.73,
       "week1_flag": false,
       "issue_price": 65.0
     },
@@ -510,7 +515,7 @@
       },
       "listing_date": "2026-12-08",
       "issue_price": 172.0,
-      "week1_move_pct": 4.74,
+      "week1_move_pct": null,
       "week1_flag": false,
       "listing_price": 172.0
     },
@@ -537,7 +542,7 @@
         "employee": 1.88
       },
       "listing_date": "2026-12-09",
-      "week1_move_pct": -12.14,
+      "week1_move_pct": -11.13,
       "week1_flag": false,
       "issue_price": 111.0,
       "listing_price": 112.1
@@ -545,7 +550,7 @@
     {
       "id": "tmc-transformers-india-ipo-3177",
       "company": "TMC Transformers (India) Ltd.",
-      "symbol": "",
+      "symbol": "TMCINDIA",
       "segment": "Mainboard",
       "gmp": null,
       "applications": null,
@@ -555,7 +560,7 @@
       "sale_type": "Fresh capital only",
       "source": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/",
       "details_url": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/",
-      "status": "Closed",
+      "status": "Listed",
       "price_band": "₹611 to ₹642",
       "subscription": {
         "total": 246.6,
@@ -563,7 +568,12 @@
         "nii": 5.33,
         "retail": 5.35,
         "employee": 2.5
-      }
+      },
+      "listing_date": "2026-12-11",
+      "issue_price": 642.0,
+      "listing_price": 700.0,
+      "week1_move_pct": 10.0,
+      "week1_flag": false
     },
     {
       "id": "encube-ethicals-ipo-3211",
@@ -590,13 +600,13 @@
       "listing_date": "2026-12-10",
       "issue_price": 657.0,
       "listing_price": 945.0,
-      "week1_move_pct": 5.37,
+      "week1_move_pct": 3.35,
       "week1_flag": false
     },
     {
       "id": "travelstack-tech-ipo-2811",
       "company": "Travelstack Tech Ltd.",
-      "symbol": "",
+      "symbol": "TRAVELPLUS",
       "segment": "Mainboard",
       "gmp": null,
       "applications": null,
@@ -607,13 +617,18 @@
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/",
       "details_url": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/",
-      "status": "Closed",
+      "status": "Listed",
       "subscription": {
         "total": 298.19,
         "qib": 1.42,
         "nii": 0.12,
         "retail": 0.81
-      }
+      },
+      "listing_date": "2026-12-11",
+      "listing_price": 173.9,
+      "issue_price": 175.0,
+      "week1_move_pct": -15.16,
+      "week1_flag": false
     },
     {
       "id": "gujarat-victory-forging-ipo-2975",
@@ -649,15 +664,15 @@
       "sale_type": "Fresh capital only",
       "source": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
       "details_url": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
-      "status": "Open",
+      "status": "Closed",
       "price_band": "₹225 to ₹240",
       "issue_size_cr": 153.24,
       "subscription": {
         "total": 45.19,
-        "qib": 14.35,
-        "nii": 137.42,
-        "retail": 21.87,
-        "employee": 4.43
+        "qib": 65.14,
+        "nii": 227.9,
+        "retail": 35.41,
+        "employee": 5.4
       }
     },
     {
@@ -677,9 +692,9 @@
       "status": "Open",
       "subscription": {
         "total": 355.07,
-        "qib": 0.13,
-        "nii": 0.04,
-        "retail": 0.05
+        "qib": 1.0,
+        "nii": 0.05,
+        "retail": 0.07
       }
     },
     {
@@ -700,9 +715,9 @@
       "subscription": {
         "total": 445.21,
         "qib": 2.19,
-        "nii": 0.08,
-        "retail": 0.11,
-        "employee": 0.26
+        "nii": 0.2,
+        "retail": 0.16,
+        "employee": 0.36
       }
     },
     {
@@ -719,12 +734,12 @@
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
       "details_url": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
-      "status": "Open",
+      "status": "Closed",
       "subscription": {
         "total": 292.5,
-        "qib": 2.44,
-        "nii": 0.13,
-        "retail": 0.23
+        "qib": 2.87,
+        "nii": 0.31,
+        "retail": 0.34
       }
     },
     {
@@ -736,7 +751,7 @@
       "applications": null,
       "first_seen": "2026-12-06",
       "close_date": "2026-12-14",
-      "issue_size_cr": 1418.81,
+      "issue_size_cr": 1418.39,
       "sale_type": "Fresh capital cum OFS",
       "source": "https://www.chittorgarh.com/ipo/social-worth-technologies-ipo/3164/",
       "details_url": "https://www.chittorgarh.com/ipo/social-worth-technologies-ipo/3164/",
@@ -744,10 +759,10 @@
       "price_band": "₹170 to ₹179",
       "subscription": {
         "total": 424.32,
-        "qib": 0.39,
-        "nii": 0.0,
-        "retail": 0.03,
-        "employee": 0.62
+        "qib": 1.05,
+        "nii": 0.02,
+        "retail": 0.05,
+        "employee": 0.92
       }
     },
     {
@@ -767,9 +782,9 @@
       "price_band": "₹400 to ₹422",
       "subscription": {
         "total": 290.1,
-        "qib": 0.05,
-        "nii": 0.34,
-        "retail": 0.36
+        "qib": 0.07,
+        "nii": 0.84,
+        "retail": 0.67
       }
     },
     {
@@ -786,7 +801,14 @@
       "sale_type": "Fresh capital only",
       "source": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
       "details_url": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
-      "status": "Open"
+      "status": "Open",
+      "subscription": {
+        "qib": 0.04,
+        "nii": 0.01,
+        "retail": 0.1,
+        "employee": 0.51,
+        "total": 0.04
+      }
     },
     {
       "id": "atomberg-technologies-ipo-3227",
@@ -802,7 +824,46 @@
       "source": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
       "details_url": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
       "status": "Open",
-      "price_band": "₹120 to ₹127"
+      "price_band": "₹120 to ₹127",
+      "subscription": {
+        "qib": 0.0,
+        "nii": 0.17,
+        "retail": 0.52,
+        "employee": 0.1,
+        "total": 0.08
+      }
+    },
+    {
+      "id": "appl-containers-ipo-2643",
+      "company": "Appl Containers Ltd.",
+      "symbol": "",
+      "segment": "Mainboard",
+      "gmp": null,
+      "applications": null,
+      "first_seen": "2026-12-11",
+      "close_date": "2026-12-21",
+      "price_band": "₹774 to ₹819",
+      "issue_size_cr": 306.72,
+      "sale_type": "Fresh capital cum OFS",
+      "source": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
+      "details_url": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
+      "status": "Open"
+    },
+    {
+      "id": "sillverton-industries-ipo-2499",
+      "company": "Sillverton Industries Ltd.",
+      "symbol": "",
+      "segment": "Mainboard",
+      "gmp": null,
+      "applications": null,
+      "first_seen": "2026-12-11",
+      "close_date": "2026-12-18",
+      "price_band": "₹68 to ₹72",
+      "issue_size_cr": 425.0,
+      "sale_type": "Fresh capital cum OFS",
+      "source": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
+      "details_url": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
+      "status": "Open"
     }
   ]
 }
